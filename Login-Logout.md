@@ -1,0 +1,1 @@
+This allows to login into their account once they have registered.  The login will check if the email and password match any in the database, if valid it will log the user in.  Once the user is logged in the link will change to that of a logout, allowing the user to log out of their account once they are done.
