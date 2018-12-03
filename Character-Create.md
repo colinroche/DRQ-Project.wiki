@@ -1,1 +1,1 @@
-This page is where the user creates their character, the user is prompted to put the character name, class and background.  This is then saved to the posts database.
+This page is where the user creates their character, the user is prompted to put the character name, class, background and personality.  The user creates a character of their own choosing, their backstory, objective and how they plan to achieve it.
