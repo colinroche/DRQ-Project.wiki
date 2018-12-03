@@ -1,0 +1,1 @@
+This page is where the user creates their character, the user is prompted to put the character name, class and background.  This is then saved to the posts database.
