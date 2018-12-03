@@ -1,0 +1,1 @@
+This page will show the user the list of characters they have created, which are stored in the database.  The list of character will have one present already giving the users an example of a character.  The user will be to delete and edit the character present.
