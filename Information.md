@@ -1,0 +1,1 @@
+This is just a simple information page outlining the characteristics of each class.  This is used to give the user a base idea of what their character is like so the create their background accordingly
