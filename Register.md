@@ -1,0 +1,1 @@
+This is where the user will make an account putting in their email and password.  This is then stored in the user database, which stores all registered users.
